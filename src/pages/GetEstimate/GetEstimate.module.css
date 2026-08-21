@@ -1,0 +1,352 @@
+.page {
+  min-height: 100vh;
+  background: var(--sand);
+  display: flex;
+  flex-direction: column;
+}
+
+.wrap {
+  max-width: 640px;
+  padding-top: var(--space-lg);
+  padding-bottom: var(--space-2xl);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.badgeWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.badgeIcon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--success);
+  color: var(--white);
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeText {
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--navy);
+}
+
+/* Progress bar */
+.progressTrack {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2.5rem;
+  margin-bottom: var(--space-lg);
+}
+
+.progressStep {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.85rem;
+  border: 2px solid var(--border);
+  color: var(--muted);
+  background: var(--white);
+}
+
+.dotActive {
+  border-color: var(--sunset-deep);
+  color: var(--sunset-deep);
+  background: var(--white);
+}
+
+.dotDone {
+  background: var(--success);
+  border-color: var(--success);
+  color: var(--white);
+}
+
+.progressLabel {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Outer wizard card — flat, page-integrated */
+.wizardCard {
+  background: none;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.stepTitle {
+  font-size: var(--fs-h2);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.stepSub {
+  text-align: center;
+  font-size: 0.98rem;
+  margin-bottom: var(--space-md);
+}
+
+/* Option cards */
+.optionRow {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.junkGrid {
+  display: flex;
+  gap: 1rem;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.junkGrid .wizardOption {
+  flex: 1 1 calc(50% - 0.5rem);
+  min-width: 140px;
+}
+
+.wizardOption {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem;
+  text-align: left;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wizardOption:hover {
+  border-color: var(--ocean-light);
+}
+
+.wizardOptionSelected {
+  border-color: var(--sunset-deep);
+  box-shadow: 0 0 0 1px var(--sunset-deep);
+}
+
+.checkbox {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 5px;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: var(--white);
+  margin-top: 2px;
+}
+
+.checkboxChecked {
+  background: var(--sunset-deep);
+  border-color: var(--sunset-deep);
+}
+
+.wizardOptionContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.3rem;
+  min-height: 44px;
+}
+
+.optionLabel {
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+.optionSublabel {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* Distance fee notice */
+.distanceNotice {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease, margin-top 0.3s ease;
+  font-size: 0.88rem;
+  color: var(--sunset-deep);
+  background: rgba(242, 153, 74, 0.1);
+  border-radius: var(--radius-sm);
+  padding: 0 1rem;
+}
+
+.distanceNoticeVisible {
+  max-height: 120px;
+  opacity: 1;
+  padding: 0.85rem 1rem;
+  margin-top: 1rem;
+}
+
+/* Step 3 form */
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.fieldLabel {
+  font-family: var(--font-label);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.input,
+.textarea {
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  color: var(--navy);
+  background: var(--white);
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--ocean-light);
+}
+
+.textarea {
+  resize: vertical;
+}
+
+/* Footer nav */
+.wizardCardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: var(--space-lg);
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--muted);
+  padding: 0.9rem 0.5rem;
+}
+
+.backBtn:hover {
+  color: var(--navy);
+}
+
+.nextBtn {
+  background: var(--gradient-sunset);
+  color: var(--white);
+  border: none;
+  border-radius: 999px;
+  font-family: var(--font-label);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.9rem 2.2rem;
+  margin-left: auto;
+  box-shadow: 0 8px 20px rgba(232, 98, 44, 0.3);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.nextBtn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.nextBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Success state */
+.success {
+  text-align: center;
+  padding: var(--space-lg) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.successIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--success);
+  color: var(--white);
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.successTitle {
+  font-size: var(--fs-h2);
+}
+
+.successText {
+  font-size: 1rem;
+  max-width: 46ch;
+}
+
+.successCta {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .progressTrack {
+    gap: 1.25rem;
+  }
+  .progressLabel {
+    font-size: 0.68rem;
+  }
+}

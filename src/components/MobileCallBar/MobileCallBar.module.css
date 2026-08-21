@@ -1,0 +1,35 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 780px) {
+  .bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 200;
+    display: flex;
+    box-shadow: 0 -4px 16px rgba(10, 37, 64, 0.18);
+  }
+
+  .callBtn,
+  .estimateBtn {
+    flex: 1;
+    text-align: center;
+    padding: 0.95rem 0.5rem;
+    font-family: var(--font-label);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+
+  .callBtn {
+    background: var(--navy);
+    color: var(--white);
+  }
+
+  .estimateBtn {
+    background: var(--gradient-sunset);
+    color: var(--white);
+  }
+}
